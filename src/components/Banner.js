@@ -6,24 +6,24 @@ function Banner() {
             <Carousel.Item interval={3000}>
                 <img src="/images/banner1.jpg" alt="Banner 1" />
                 <Carousel.Caption>
-                    <h2>Now Showing</h2>
-                    <p>Discover the latest movies.</p>
+                    <h2>DISCOVER YOUR MOVIE</h2>
+                    <p>Enjoy the latest movies and exciting cinema experiences.</p>
                 </Carousel.Caption>
             </Carousel.Item>
 
             <Carousel.Item interval={3000}>
                 <img src="/images/banner2.jpg" alt="Banner 2" />
                 <Carousel.Caption>
-                    <h2>Coming Soon</h2>
-                    <p>Explore upcoming movies.</p>
+                    <h2>SPECIAL MOVIE TICKET</h2>
+                    <p>Get special offers when booking your favorite movie tickets.</p>
                 </Carousel.Caption>
             </Carousel.Item>
 
             <Carousel.Item interval={3000}>
                 <img src="/images/banner3.jpg" alt="Banner 3" />
                 <Carousel.Caption>
-                    <h2>Cinema Ticket</h2>
-                    <p>Book your favorite movie tickets.</p>
+                    <h2>BOOK YOUR TICKETS NOW</h2>
+                    <p>Choose your favorite movie and book your tickets today.</p>
                 </Carousel.Caption>
             </Carousel.Item>
         </Carousel>

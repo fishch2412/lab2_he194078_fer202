@@ -18,7 +18,7 @@ function App() {
 
             <Container className="py-4" id="movies">
                 <h2 className="movie-heading">
-                    Movie List
+                    NOW SHOWING
                 </h2>
 
                 <MovieList movies={movies} />

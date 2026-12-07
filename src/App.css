@@ -8,33 +8,7 @@ body {
 
 /* ================= HEADER ================= */
 
-.movie-header {
-    background-color: #212529;
-    padding: 15px 0;
-}
 
-.movie-header .navbar-brand {
-    color: white;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.movie-header .navbar-brand:hover {
-    color: #ffc107;
-}
-
-.movie-header .nav-link {
-    color: white;
-    margin-left: 15px;
-}
-
-.movie-header .nav-link:hover {
-    color: #ffc107;
-}
-
-.movie-header .navbar-toggler {
-    background-color: white;
-}
 
 /* ================= BANNER ================= */
 
@@ -52,7 +26,6 @@ body {
 /* ================= MOVIE HEADING ================= */
 
 .movie-heading {
-    text-align: center;
     font-weight: bold;
     margin-bottom: 25px;
 }

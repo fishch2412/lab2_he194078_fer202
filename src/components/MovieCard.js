@@ -1,4 +1,4 @@
-import { Card } from "react-bootstrap";
+import { Card, Button } from "react-bootstrap";
 
 function MovieCard({ movie }) {
     return (
@@ -30,6 +30,14 @@ function MovieCard({ movie }) {
                 <Card.Text className="movie-status">
                     Status: {movie.status}
                 </Card.Text>
+
+                <Button
+                    variant="primary"
+                    className="mt-auto"
+                    disabled={movie.availableTickets === 0}
+                >
+                    Buy Ticket
+                </Button>
             </Card.Body>
         </Card>
     );
